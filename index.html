@@ -1,0 +1,637 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>نظافة الرياض | شركة نظافة مودرن بالرياض 0542760724</title>
+    <meta name="description"
+        content="شركة نظافة بالرياض بستايل عصري - فلل، شقق، مجالس، خزانات، مكيفات، حشرات - اتصل 0542760724">
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700;900&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Cairo', sans-serif;
+            scroll-behavior: smooth
+        }
+
+        :root {
+            --bg: #f8fbff;
+            --card: #fff;
+            --text: #1a2333;
+            --muted: #667085;
+            --grad: linear-gradient(135deg, #7c3aed, #06b6d4, #00c2a8);
+            --accent: #06b6d4
+        }
+
+        body {
+            background: var(--bg);
+            color: var(--text);
+            line-height: 1.9;
+            overflow-x: hidden
+        }
+
+        a {
+            text-decoration: none;
+            color: inherit
+        }
+
+        .top {
+            background: var(--grad);
+            text-align: center;
+            padding: 9px;
+            font-weight: 800;
+            font-size: 14px;
+            color: #fff
+        }
+
+        header {
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            background: rgba(255, 255, 255, .92);
+            backdrop-filter: blur(15px);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 14px 5%;
+            border-bottom: 1px solid #eef2f7;
+            box-shadow: 0 4px 20px rgba(0, 0, 0, .04)
+        }
+
+        .logo {
+            font-size: 28px;
+            font-weight: 900
+        }
+
+        .logo b {
+            background: var(--grad);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent
+        }
+
+        nav a {
+            margin: 0 10px;
+            font-weight: 700;
+            color: #344054
+        }
+
+        nav a:hover {
+            color: #06b6d4
+        }
+
+        .btn {
+            background: var(--grad);
+            color: #fff;
+            padding: 13px 24px;
+            border-radius: 100px;
+            font-weight: 900;
+            display: inline-block;
+            border: none;
+            cursor: pointer;
+            box-shadow: 0 10px 25px rgba(6, 182, 212, .25);
+            transition: .3s
+        }
+
+        .btn:hover {
+            transform: scale(1.05)
+        }
+
+        .btn-ghost {
+            background: #fff;
+            border: 1px solid #e0e7ff;
+            color: #344054;
+            box-shadow: none
+        }
+
+        .hero {
+            padding: 55px 5%;
+            display: flex;
+            gap: 35px;
+            align-items: center;
+            flex-wrap: wrap;
+            position: relative;
+            background: linear-gradient(180deg, #eef6ff, #fff)
+        }
+
+        .hero>div {
+            flex: 1;
+            min-width: 300px
+        }
+
+        .hero h1 {
+            font-size: 50px;
+            line-height: 1.2;
+            font-weight: 900;
+            color: #101828
+        }
+
+        .hero h1 span {
+            background: var(--grad);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent
+        }
+
+        .hero p {
+            color: var(--muted);
+            margin: 18px 0;
+            font-size: 18px
+        }
+
+        .hero img {
+            width: 540px;
+            max-width: 100%;
+            border-radius: 28px;
+            border: 4px solid #fff;
+            box-shadow: 0 25px 50px rgba(0, 0, 0, .12);
+            animation: float 4s ease-in-out infinite
+        }
+
+        @keyframes float {
+
+            0%,
+            100% {
+                transform: translateY(0)
+            }
+
+            50% {
+                transform: translateY(-10px)
+            }
+        }
+
+        .stats {
+            display: flex;
+            gap: 12px;
+            margin-top: 25px;
+            flex-wrap: wrap
+        }
+
+        .stat {
+            background: #fff;
+            border: 1px solid #eef2f7;
+            padding: 14px 16px;
+            border-radius: 16px;
+            text-align: center;
+            flex: 1;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, .04)
+        }
+
+        .stat b {
+            font-size: 20px;
+            color: #7c3aed
+        }
+
+        section {
+            padding: 50px 5%
+        }
+
+        h2 {
+            font-size: 33px;
+            text-align: center;
+            color: #101828
+        }
+
+        h2 span {
+            background: var(--grad);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent
+        }
+
+        .sub {
+            text-align: center;
+            color: var(--muted);
+            margin: 10px 0 28px
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(270px, 1fr));
+            gap: 20px
+        }
+
+        .card {
+            background: #fff;
+            border: 1px solid #eef2f7;
+            border-radius: 24px;
+            overflow: hidden;
+            box-shadow: 0 8px 25px rgba(0, 0, 0, .05);
+            transition: .35s
+        }
+
+        .card:hover {
+            transform: translateY(-8px);
+            border-color: #06b6d4;
+            box-shadow: 0 15px 35px rgba(6, 182, 212, .15)
+        }
+
+        .card img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover
+        }
+
+        .card .in {
+            padding: 20px
+        }
+
+        .card h3 {
+            font-size: 21px;
+            color: #101828
+        }
+
+        .card p {
+            color: var(--muted);
+            font-size: 15px;
+            margin: 8px 0
+        }
+
+        .glass {
+            background: #fff;
+            border: 1px solid #eef2f7;
+            border-radius: 22px;
+            padding: 28px;
+            box-shadow: 0 8px 25px rgba(0, 0, 0, .05)
+        }
+
+        input,
+        textarea,
+        select {
+            width: 100%;
+            padding: 14px;
+            margin: 8px 0;
+            border-radius: 12px;
+            border: 1px solid #d0d5dd;
+            background: #fff;
+            color: #101828
+        }
+
+        article {
+            background: #fff;
+            border: 1px solid #eef2f7;
+            border-radius: 24px;
+            padding: 32px;
+            margin-bottom: 28px;
+            box-shadow: 0 8px 25px rgba(0, 0, 0, .04)
+        }
+
+        article h3 {
+            font-size: 27px;
+            color: #101828
+        }
+
+        article img {
+            width: 100%;
+            max-height: 400px;
+            object-fit: cover;
+            border-radius: 18px;
+            margin: 14px 0
+        }
+
+        article p {
+            color: #475467
+        }
+
+        article h4 {
+            margin: 18px 0 6px;
+            color: #7c3aed
+        }
+
+        .faq {
+            background: #fff;
+            padding: 18px;
+            border-radius: 14px;
+            margin-bottom: 10px;
+            cursor: pointer;
+            border: 1px solid #eef2f7
+        }
+
+        .faq p {
+            display: none;
+            color: var(--muted);
+            margin-top: 8px
+        }
+
+        .faq.open p {
+            display: block
+        }
+
+        footer {
+            background: #101828;
+            color: #d0d5dd;
+            padding: 40px 5%;
+            text-align: center
+        }
+
+        .whats {
+            position: fixed;
+            bottom: 20px;
+            left: 20px;
+            background: #25D366;
+            color: #fff;
+            padding: 14px 20px;
+            border-radius: 100px;
+            font-weight: 900;
+            z-index: 100;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, .2)
+        }
+
+        .call {
+            position: fixed;
+            bottom: 20px;
+            right: 20px;
+            background: var(--grad);
+            color: #fff;
+            padding: 14px 20px;
+            border-radius: 100px;
+            font-weight: 900;
+            z-index: 100
+        }
+
+        .filter {
+            text-align: center;
+            margin-bottom: 22px
+        }
+
+        .filter button {
+            padding: 9px 18px;
+            border-radius: 100px;
+            border: 1px solid #d0d5dd;
+            background: #fff;
+            color: #344054;
+            cursor: pointer;
+            margin: 4px;
+            font-weight: 700
+        }
+
+        .filter button.active {
+            background: var(--grad);
+            color: #fff;
+            border: none
+        }
+
+        @media(max-width:700px) {
+            .hero h1 {
+                font-size: 33px
+            }
+
+            nav {
+                display: none
+            }
+
+            .call {
+                display: none
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="top">✨ معاينة مجانية + خصم لعملاء اليوم - اتصل وواتساب: 0542760724 ✨</div>
+
+    <header>
+        <div class="logo">NADAFA <b>الرياض ✨</b></div>
+        <nav><a href="#home">الرئيسية</a><a href="#services">خدماتنا</a><a href="#articles">المقالات</a><a
+                href="#faq">الأسئلة</a><a href="#contact">احجز</a></nav>
+        <a class="btn" href="https://wa.me/966542760724">📞 0542760724</a>
+    </header>
+
+    <div class="hero" id="home">
+        <div>
+            <div
+                style="background:#eef6ff;display:inline-block;padding:7px 14px;border-radius:100px;font-size:14px;font-weight:700">
+                ⭐ 4.9 | +2500 عميل سعيد في الرياض</div>
+            <h1>بيتك يلمع<br><span>من غير ما تتعب</span><br>احنا علينا كل حاجة</h1>
+            <p>تنظيف فلل وشقق • غسيل مجالس وكنب • نظافة وعزل خزانات • مكافحة حشرات • غسيل مكيفات<br>فريق محترف يوصل في
+                نفس اليوم، مواد آمنة، وضمان حقيقي. اتصل واعرف عرض اليوم.</p>
+            <a class="btn" href="https://wa.me/966542760724">💬 احجز واتساب الآن</a>
+            <a class="btn btn-ghost" href="tel:0542760724" style="margin-right:10px">📞 اتصل بنا</a>
+            <div class="stats">
+                <div class="stat"><b>+2500</b><br>عميل سعيد</div>
+                <div class="stat"><b>4.9 ⭐</b><br>تقييم العملاء</div>
+                <div class="stat"><b>اليوم</b><br>نوصل في نفس اليوم</div>
+                <div class="stat"><b>ضمان</b><br>إعادة مجانية</div>
+            </div>
+        </div>
+        <img src="hero.webp.jpeg" alt="شركة نظافة بالرياض">
+    </div>
+
+    <section id="services" style="padding-top:10px">
+        <h2>خدماتنا <span>المودرن</span></h2>
+        <p class="sub">اختار خدمتك .. واحنا نخلصها باحترافية وشياكة - اتصل واعرف سعر اليوم</p>
+        <div class="filter">
+            <button class="active" onclick="filterS('all',this)">الكل</button>
+            <button onclick="filterS('clean',this)">تنظيف</button>
+            <button onclick="filterS('wash',this)">غسيل</button>
+            <button onclick="filterS('tank',this)">خزانات</button>
+            <button onclick="filterS('pest',this)">حشرات ومكيفات</button>
+        </div>
+        <div class="grid" id="grid">
+            <div class="card" data-cat="clean"><img src="villa.webp.jpeg">
+                <div class="in">
+                    <h3>🏠 تنظيف فلل</h3>
+                    <p>تنظيف عميق للفلل، أرضيات، واجهات، مسابح، تعقيم كامل.</p><br><a class="btn"
+                        href="https://wa.me/966542760724?text=عاوز تنظيف فيلا">احجز الآن</a> <a href="#art1"
+                        style="color:#7c3aed;font-weight:800">اقرأ المقال ←</a>
+                </div>
+            </div>
+            <div class="card" data-cat="clean"><img src="apartment.webp.jpeg">
+                <div class="in">
+                    <h3>🏢 تنظيف شقق</h3>
+                    <p>تنظيف شقق كامل، مطابخ، حمامات، غرف، تعقيم وتعطير.</p><br><a class="btn"
+                        href="https://wa.me/966542760724?text=عاوز تنظيف شقة">احجز الآن</a> <a href="#art2"
+                        style="color:#7c3aed;font-weight:800">اقرأ المقال ←</a>
+                </div>
+            </div>
+            <div class="card" data-cat="wash"><img src="sofa.webp.jpeg">
+                <div class="in">
+                    <h3>🛋️ غسيل مجالس وكنب</h3>
+                    <p>غسيل بالبخار، إزالة بقع، تعقيم وتعطير، يرجع جديد.</p><br><a class="btn"
+                        href="https://wa.me/966542760724?text=عاوز غسيل مجالس">احجز الآن</a> <a href="#art3"
+                        style="color:#7c3aed;font-weight:800">اقرأ المقال ←</a>
+                </div>
+            </div>
+            <div class="card" data-cat="tank"><img src="tank-clean.webp.jpeg">
+                <div class="in">
+                    <h3>💧 نظافة خزانات</h3>
+                    <p>تنظيف وتعقيم الخزانات بمواد آمنة ومعتمدة.</p><br><a class="btn"
+                        href="https://wa.me/966542760724?text=عاوز تنظيف خزان">احجز الآن</a> <a href="#art4"
+                        style="color:#7c3aed;font-weight:800">اقرأ المقال ←</a>
+                </div>
+            </div>
+            <div class="card" data-cat="tank"><img src="tank-isolation.webp.jpeg">
+                <div class="in">
+                    <h3>🛡️ عزل خزانات</h3>
+                    <p>عزل مائي وحراري يحمي خزانك لسنوات.</p><br><a class="btn"
+                        href="https://wa.me/966542760724?text=عاوز عزل خزان">احجز الآن</a> <a href="#art5"
+                        style="color:#7c3aed;font-weight:800">اقرأ المقال ←</a>
+                </div>
+            </div>
+            <div class="card" data-cat="pest"><img src="pest.webp.jpeg">
+                <div class="in">
+                    <h3>🐜 مكافحة حشرات</h3>
+                    <p>رش آمن بدون رائحة، ومتابعة بعد الخدمة.</p><br><a class="btn"
+                        href="https://wa.me/966542760724?text=عاوز مكافحة حشرات">احجز الآن</a> <a href="#art6"
+                        style="color:#7c3aed;font-weight:800">اقرأ المقال ←</a>
+                </div>
+            </div>
+            <div class="card" data-cat="pest"><img src="ac.webp.jpeg">
+                <div class="in">
+                    <h3>❄️ غسيل مكيفات</h3>
+                    <p>غسيل عميق، هواء أنقى وتبريد أقوى.</p><br><a class="btn"
+                        href="https://wa.me/966542760724?text=عاوز غسيل مكيف">احجز الآن</a> <a href="#art7"
+                        style="color:#7c3aed;font-weight:800">اقرأ المقال ←</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="articles">
+        <h2>المدونة <span>+ المقالات</span></h2>
+        <p class="sub">كل مقال +1000 كلمة - مفيد ليك ولجوجل</p>
+        <div style="max-width:600px;margin:0 auto 25px;display:flex;gap:8px"><input id="search"
+                placeholder="ابحث: مكيفات، خزانات، مجالس..." onkeyup="searchA()"><button class="btn"
+                onclick="searchA()">بحث</button></div>
+
+        <article id="art1">
+            <h3>1- تنظيف الفلل بالرياض: الدليل الشامل لبيت يلمع</h3><img src="villa.webp.jpeg">
+            <p>تنظيف الفلل في الرياض ليس مجرد كنس ومسح، بل عملية متكاملة تحتاج تخطيط وخبرة وفريق مدرب ومواد صحيحة.
+                الفيلا تختلف عن الشقة في كل شيء: المساحة أكبر، الغرف أكثر، فيها حوش ومسبح وواجهة وسطح وسلالم ومجالس
+                كبيرة. لذلك أي تنظيف عشوائي سيترك أماكن متسخة، وسيستهلك وقتاً طويلاً بدون نتيجة جيدة. في هذا المقال
+                سنشرح لك بالتفصيل كيف يتم تنظيف الفلل بطريقة احترافية، وما هي الأخطاء التي يجب أن تتجنبها، وكيف تختار
+                شركة موثوقة، وكيف تحافظ على فيلتك نظيفة لأطول فترة ممكنة. الغبار في الرياض يدخل من كل مكان، بسبب الرياح
+                والجو الجاف. الغبار لا يتجمع على الأرض فقط، بل يدخل داخل المكيفات والستائر والسجاد والكنب والمراتب. مع
+                الوقت يتحول الغبار إلى بكتيريا وعث غبار، ويسبب حساسية وربو، خصوصاً للأطفال وكبار السن. التنظيف الاحترافي
+                يستخدم أجهزة شفط قوية ومواد تعقيم تصل للأماكن التي لا تصل لها المكنسة العادية.</p>
+            <h4>خطوات التنظيف الاحترافية</h4>
+            <p>المعاينة، إزالة الغبار من الأعلى للأسفل، تنظيف الجدران والنوافذ، تنظيف المطبخ بعمق، تنظيف الحمامات، تنظيف
+                الغرف والمجالس بالبخار، تنظيف الأرضيات، تنظيف الحوش والمسبح والواجهة، التعطير النهائي. لو فيلتك فيها
+                أطفال أو حيوانات، نظف عميق كل شهرين، ولو هادئة كل 3-4 شهور. أخطاء شائعة: الكلور على الرخام، الماء الكثير
+                على الباركيه، مواد قوية على الكنب. لاختيار شركة موثوقة ابحث عن تقييمات حقيقية وصور أعمال وفريق ملتزم
+                ومواد آمنة وسعر واضح وضمان. اتصل بنا على <b>0542760724</b> ونصلك في النرجس، الياسمين، العليا، النخيل،
+                الملقا، وكل الرياض.</p>
+        </article>
+
+        <article id="art2">
+            <h3>2- تنظيف الشقق بالرياض: نظافة عميقة في وقت قياسي</h3><img src="apartment.webp.jpeg">
+            <p>كثير من سكان الرياض يعيشون في شقق، ويعانون من نفس المشكلة: الشقة تتسخ بسرعة، والوقت ضيق، والتنظيف اليومي
+                لا يكفي. الغبار يدخل من النوافذ، والمطبخ يتجمع فيه الدهون، والحمام يحتاج تعقيماً مستمراً، والكنب والسجاد
+                يتسخان بسرعة. في هذا المقال سنشرح لك كيف تنظف شقتك بطريقة ذكية، ومتى تحتاج شركة محترفة، وما هو الجدول
+                المثالي للتنظيف، وكيف توفر وقتك. الشقق تتسخ أسرع بسبب الغبار والرياح، والتكييف المستمر، والطبخ اليومي،
+                والأحذية. الحل أن تنظف بذكاء: من الأعلى للأسفل، ابدأ بالغرف النظيفة، استخدم فوطة مايكروفايبر، ومكنسة
+                قوية، ومواد آمنة. خطة التنظيف: ترتيب، غبار، نوافذ، مطبخ، حمامات، غرف نوم، صالة، أرضيات، تعطير. جدول
+                أسبوعي: السبت غبار، الأحد مطبخ، الاثنين حمامات، الثلاثاء غرف، الأربعاء صالة، الخميس غسيل، الجمعة راحة.
+                اطلب تنظيفاً عميقاً كل شهر. اتصل على <b>0542760724</b> مع ضمان إعادة مجانية.</p>
+        </article>
+
+        <article id="art3">
+            <h3>3- غسيل مجالس وكنب: رجع مجلسك جديد</h3><img src="sofa.webp.jpeg">
+            <p>المجلس هو واجهة بيتك، وأول مكان يجلس فيه ضيوفك. مع الوقت يتجمع على الكنب الغبار وبقع القهوة والشاي
+                والأكل، وتبدأ الرائحة تتغير، ولون القماش يبهت. الغسيل العادي بالماء والصابون لا يكفي، بل قد يزيد
+                المشكلة. الحل هو الغسيل الاحترافي بالبخار الذي يدخل داخل أنسجة القماش، ويذيب الدهون والبقع، ويقتل
+                البكتيريا وعث الغبار بنسبة 99%. البخار آمن على الأطفال ومرضى الحساسية. بعد البخار يتم الشفط والتجفيف
+                والتعطير. النتيجة: كنب نظيف، ألوان زاهية، ريحة جميلة. البخار مناسب للقماش والقطيفة، والجاف مناسب للجلد.
+                لا تفرك البقعة بقوة، بل امتصها بفوطة ناشفة فوراً، واطلب غسيلاً احترافياً كل 4-6 شهور. اتصل على
+                <b>0542760724</b>.</p>
+        </article>
+
+        <article id="art4">
+            <h3>4- نظافة خزانات: مياه نظيفة = عائلة صحية</h3><img src="tank-clean.webp.jpeg">
+            <p>خزان المياه هو مصدر المياه في بيتك، لو كان متسخاً، فكل المياه التي تشربها وتطبخ بها ستكون ملوثة. مع الوقت
+                يتكون طحالب ورواسب وصدأ وبكتيريا، خصوصاً في صيف الرياض الحار. التنظيف الصحيح يتم بتفريغ الخزان، وإزالة
+                الرواسب، وفرك الجدران، وغسله، وتعقيمه بمواد معتمدة، ثم شطفه وملئه. المياه الملوثة تسبب إسهال وتسمم
+                وحساسية وتساقط شعر. يجب تنظيف الخزان كل 6 شهور، ولو قديم كل 3 شهور. علامات أنه يحتاج تنظيف: تغير لون،
+                رائحة غريبة، طعم غير طبيعي. لا تنظفه بنفسك بمواد مجهولة. اتصل على <b>0542760724</b>.</p>
+        </article>
+
+        <article id="art5">
+            <h3>5- عزل خزانات: حماية تدوم سنوات</h3><img src="tank-isolation.webp.jpeg">
+            <p>العزل هو الطبقة التي تحمي خزانك من الداخل والخارج، وتمنع التسرب والحرارة والبكتيريا. بدون عزل سيتسخ
+                الخزان بسرعة، وستتسرب المياه وتضر بسقف بيتك، وستسخن المياه في الصيف. أنواع العزل: المائي يمنع التسرب،
+                الحراري يمنع سخونة المياه، الإيبوكسي طبقة ناعمة وآمنة تدوم سنوات، الأسمنتي لمعالجة الشقوق. خطوات العزل:
+                تنظيف، معالجة شقوق، طبقة أساس، طبقات عزل، تجفيف، اختبار. فوائد العزل: مياه باردة، توفير فاتورة، حماية
+                خرسانة، منع طحالب، إطالة عمر الخزان. لا تسترخص في العزل. اطلب ضماناً مكتوباً. اتصل على <b>0542760724</b>
+                لمعاينة مجانية.</p>
+        </article>
+
+        <article id="art6">
+            <h3>6- مكافحة حشرات: بيتك بدون حشرات ولا رائحة</h3><img src="pest.webp.jpeg">
+            <p>الحشرات في الرياض مشكلة شائعة بسبب الحرارة والرطوبة وبقايا الطعام. الصراصير والنمل والبق والفئران تنقل
+                الأمراض وتلوث الطعام. المكافحة الصحيحة لا تكون برش عشوائي، بل بفحص البيت، وتحديد نوع الحشرة ومصدرها،
+                واختيار المبيد الآمن، والرش في الأماكن الصحيحة، وسد الفتحات. نصائح للوقاية: لا تترك طعاماً مكشوفاً، أغلق
+                القمامة، نظف المطبخ يومياً، سد الفتحات، جفف التسرب. اطلب مكافحة وقائية كل 3 شهور. شركتنا تستخدم مبيدات
+                آمنة بدون رائحة، مع متابعة بعد الخدمة. اتصل على <b>0542760724</b>.</p>
+        </article>
+
+        <article id="art7">
+            <h3>7- غسيل مكيفات: تبريد أقوى وفاتورة أقل</h3><img src="ac.webp.jpeg">
+            <p>هل مكيفك لم يعد يبرد مثل أول؟ أو رائحته كريهة؟ أو فاتورتك زادت؟ السبب غالباً اتساخ المكيف. الغبار والعفن
+                يتجمعان على الفلاتر والمروحة، فيضعف التبريد، ويزيد استهلاك الكهرباء، وينتشر الهواء الملوث. الحل هو
+                الغسيل العميق: فك الغطاء والفلاتر، غسيلها، غسيل الوحدة الداخلية بماكينة بخار، تنظيف الخارجية، فحص
+                الفريون. فوائد الغسيل: هواء أنقى، تبريد أقوى، توفير كهرباء، إطالة عمر المكيف، التخلص من الروائح. غسل
+                المكيف كل 3 شهور في الصيف، وكل 6 شهور في الشتاء. اتصل على <b>0542760724</b> وسيصلك فني اليوم.</p>
+        </article>
+    </section>
+
+    <section id="faq">
+        <h2>❓ <span>الأسئلة</span> الشائعة</h2>
+        <div class="glass">
+            <div class="faq" onclick="this.classList.toggle('open')">
+                <h4>هل المواد آمنة على الأطفال؟ ▼</h4>
+                <p>نعم، كل موادنا معتمدة وآمنة على الأطفال والحيوانات ومرضى الحساسية.</p>
+            </div>
+            <div class="faq" onclick="this.classList.toggle('open')">
+                <h4>كم ياخذ وقت التنظيف؟ ▼</h4>
+                <p>الشقة 2-3 ساعات، الفيلا 3-5 ساعات، المكيف 45 دقيقة.</p>
+            </div>
+            <div class="faq" onclick="this.classList.toggle('open')">
+                <h4>هل في ضمان؟ ▼</h4>
+                <p>نعم، إعادة مجانية لو لم تعجبك النتيجة، ومتابعة بعد الخدمة.</p>
+            </div>
+            <div class="faq" onclick="this.classList.toggle('open')">
+                <h4>كيف اعرف سعر خدمتي؟ ▼</h4>
+                <p>اتصل أو ابعت واتساب على 0542760724 وهنبعتلك عرض اليوم والمعاينة مجانية.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact">
+        <h2>احجز <span>الآن</span></h2>
+        <div class="glass" style="max-width:650px;margin:auto">
+            <form onsubmit="sendWA(event)">
+                <input id="n" placeholder="اسمك" required>
+                <input id="p" placeholder="رقم الجوال" required>
+                <select id="s">
+                    <option>تنظيف فلل</option>
+                    <option>تنظيف شقق</option>
+                    <option>غسيل مجالس وكنب</option>
+                    <option>نظافة خزانات</option>
+                    <option>عزل خزانات</option>
+                    <option>مكافحة حشرات</option>
+                    <option>غسيل مكيفات</option>
+                </select>
+                <textarea id="a" placeholder="عنوانك في الرياض - الحي"></textarea>
+                <button class="btn" style="width:100%">أرسل على واتساب 📲</button>
+            </form>
+            <p style="text-align:center;margin-top:15px">📞 0542760724 - نخدم كل أحياء الرياض</p>
+        </div>
+    </section>
+
+    <footer>
+        <h3>NADAFA الرياض ✨</h3>
+        <p>نظافة - تعقيم - تعطير - ضمان</p>
+        <p>© 2026 - 0542760724</p>
+    </footer>
+    <a class="whats" href="https://wa.me/966542760724">💬 واتساب</a>
+    <a class="call" href="tel:0542760724">📞 اتصل</a>
+
+    <script>
+        function filterS(cat, btn) { document.querySelectorAll('.filter button').forEach(b => b.classList.remove('active')); btn.classList.add('active'); document.querySelectorAll('#grid .card').forEach(c => { c.style.display = (cat === 'all' || c.dataset.cat === cat) ? 'block' : 'none'; }); }
+        function searchA() { let v = document.getElementById('search').value.toLowerCase(); document.querySelectorAll('#articles article').forEach(a => { a.style.display = a.innerText.toLowerCase().includes(v) ? 'block' : 'none'; }); if (v) document.getElementById('articles').scrollIntoView(); }
+        function sendWA(e) { e.preventDefault(); let msg = 'مرحبا، انا ' + document.getElementById('n').value + ' رقمي ' + document.getElementById('p').value + ' عاوز: ' + document.getElementById('s').value + ' عنواني: ' + document.getElementById('a').value; window.open('https://wa.me/966542760724?text=' + encodeURIComponent(msg), '_blank'); }
+    </script>
+</body>
+
+</html>
